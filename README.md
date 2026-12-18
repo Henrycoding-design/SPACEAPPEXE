@@ -1,5 +1,5 @@
 
-<img src="./APPICON.png" alt="SPACEAPP Logo" width="100%" style="max-width: 1000px;" />
+<img src="ui/images/APPICON.png" alt="SPACEAPP Logo" width="100%" style="max-width: 1000px;" />
 
 [![Version](https://img.shields.io/github/v/release/Henrycoding-design/SPACEAPPEXE?style=for-the-badge&label=version)](https://github.com/Henrycoding-design/SPACEAPPEXE/releases)
 [![GitHub Stars](https://img.shields.io/github/stars/Henrycoding-design/SPACEAPPEXE?style=for-the-badge)](https://github.com/Henrycoding-design/SPACEAPPEXE/stargazers)
@@ -32,6 +32,21 @@ SPACEAPP is a desktop application designed for satellite tracking, mission explo
 
 Whether you're monitoring Starlink satellites, researching scientific missions, exploring orbital mechanics, or tracking the International Space Station, SPACEAPP provides a streamlined environment for understanding humanity's activity in space.
 
+## Recent Release Highlights
+
+### v5.6.7
+
+- Improved mission and lifetime information clarity by distinguishing orbital lifetime from operational lifetime.
+- Expanded mission intelligence and made satellite information more useful when source data is incomplete.
+- Added more spacecraft visualization options, including SAR, GEO communications, and reconnaissance models.
+
+### v5.6.8
+
+- Combined the v5.6.7 improvements into the latest release.
+- Simplified account sign-in by letting users choose from saved accounts.
+- Added a clearer password recovery path that allows a new account to be created without removing existing accounts.
+- Added the Nancy Grace Roman Space Telescope to the Special list with dedicated 3D visualization. As a mission located near the Sun–Earth L2 point, it is presented without Earth-orbit tracking data.
+
 ---
 
 # Capabilities
@@ -46,7 +61,7 @@ Monitor satellites and spacecraft using live orbital data and project their path
 
 ---
 
-## 🎮 Interactive 3D Spacecraft Models *(Updated in v5.6.5)*
+## 🎮 Interactive 3D Spacecraft Models *(Updated in v5.6.8)*
 
 Inspect spacecraft structures and physical appearances directly alongside mission information and tracking data.
 
@@ -63,6 +78,10 @@ Inspect spacecraft structures and physical appearances directly alongside missio
 - CubeSat
 - SpaceX Dragon
 - **Boeing Starliner** *(New in v5.6.5)*
+- SAR / radar satellites
+- GEO communications satellites
+- Reconnaissance satellites
+- **Nancy Grace Roman Space Telescope** *(New in v5.6.8)*
 
 - **Immersive 3D Canvas:** High-fidelity gradient blue and neon purple viewport environment.
 - **Smart Camera Transition:** Reset View and initial model loads trigger an automated smooth zoom-in effect, keeping the target spacecraft beautifully framed and detailed.
@@ -89,7 +108,7 @@ Transform raw technical telemetry into comprehensive, context-rich educational i
   - Detailed mission description and current operational status
   - Days in space and estimated completed orbits
 
-- **Telemetry-Enriched AI Analysis *(Enhanced in v5.6.6):*** AI-generated mission profiles can use both satellite telemetry and web-search results to produce more context-aware assessments. Orbital data helps the model infer relevant details when direct information is unavailable, including decay risks and estimated orbital lifetime.
+- **Telemetry-Enriched AI Analysis *(Enhanced in v5.6.7):*** AI-generated mission profiles can use both satellite telemetry and web-search results to produce more context-aware assessments. Orbital and mission data help provide useful context when direct information is unavailable, including decay risks and lifetime estimates.
 
 - **Educational Insights:** AI-assisted overviews helping users understand:
   - Mission objectives and scientific contributions
@@ -128,7 +147,7 @@ Perform detailed mathematical and geometric assessments of spacecraft paths and 
   \text{Coverage Percentage} = \frac{1 - \cos(\theta)}{2}
 ```
 
-- **Lifespan Analysis:** View operational history and mission longevity information, including time spent in orbit, original mission duration, mission extensions, and estimated service lifespan.
+- **Lifetime Analysis:** View operational history and mission longevity information, including time spent in orbit, original mission duration, mission extensions, estimated orbital lifetime, and estimated operational lifetime.
 
 ---
 
@@ -225,8 +244,11 @@ Create an account with N2YO and obtain an API key (License Key) [here](https://w
 
 ## Step 3 - Login
 
-1. Enter your created credentials.
-2. Begin exploring.
+1. Choose a saved account.
+2. Enter its password.
+3. Begin exploring.
+
+If you cannot remember the password, choose **Forgot password** to start the account creation flow for an additional account. Existing accounts are preserved.
 
 ## Step 4 - Create Account
 
@@ -275,7 +297,7 @@ Cloud-hosted and automatically maintained.
 
 Stored on your device for fast local access. SPACEAPP may occasionally recommend updates to maintain tracking accuracy, search accuracy, satellite metadata, and operational status information.
 
-> [!NOTE]
+> [!NOTE] 
 > Database updates are recommended for the best experience.
 
 > [!IMPORTANT]
